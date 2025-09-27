@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhawesh Kumar | Portfolio</title>
+    
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Your Custom CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Bhawesh Kumar</a>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="cv-showcase.html" class="active">CV Showcase</a>
+        </nav>
+    </header>
+
+        <div class="download-bar reveal">
+            <p>This is a enhnaced live HTML/CSS version of my resume. You can download the compiled PDF or the original LaTeX source file below.</p>
+            <div class="download-buttons">
+                <a href="cv/main.pdf" class="btn" download>Download PDF <i class="fas fa-file-pdf"></i></a>
+                <a href="cv/main.tex" class="btn" download>Download LaTeX (.tex) <i class="fas fa-download"></i></a>
+            </div>
+        </div>
+
+    <!-- Main Container for the Two-Column Layout -->
+    <div class="resume-container">
+        
+        <!-- Left Sidebar Column -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <div class="profile-image">
+                    <img src="assets/profile-photo.jpg" alt="Bhawesh Kumar">
+                </div>
+            </div>
+
+            <section id="about-me">
+                <h2 class="sidebar-title"><i class="fas fa-user"></i> About Me</h2>
+                <p>I'm a student. I consider my self a responsible and orderly person.</p>
+            </section>
+            
+            <section id="personal-details">
+                <h2 class="sidebar-title"><i class="fas fa-id-card"></i> Personal Details</h2>
+                <ul>
+                    <li><strong>D.O.B.:</strong> 11 May 2004</li>
+                    <li><strong>F/Name:</strong> Sanjay Kumar</li>
+                    <li><strong>Marital Status:</strong> Single</li>
+                </ul>
+            </section>
+
+            <section id="contact">
+                <h2 class="sidebar-title"><i class="fas fa-address-book"></i> Contact</h2>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +49 176 24935824</li>
+                    <li><i class="fas fa-envelope"></i> bhawesh1226@gmail.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Taubertstraße 14, 14193 Berlin</li>
+                </ul>
+            </section>
+
+            <section id="objective">
+                <h2 class="sidebar-title"><i class="fas fa-bullseye"></i> Objective</h2>
+                <p>To work in an environment which encourages me to succeed and grow professionally, where I can utilize my skills and knowledge appropriately.</p>
+            </section>
+
+            <section id="language">
+                <h2 class="sidebar-title"><i class="fas fa-language"></i> Language</h2>
+                <ul>
+                    <li>English</li>
+                    <li>Punjabi</li>
+                    <li>Hindi</li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- Right Main Content Column -->
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Bhawesh Kumar</h1>
+                <p class="subtitle">Student</p>
+            </header>
+
+            <section id="education">
+                <h2 class="main-title"><i class="fas fa-graduation-cap"></i> Education</h2>
+                <div class="entry">
+                    <h3>Matriculation (10th)</h3>
+                    <p><em>(2020 - 2021)</em> | ICSE Board - 77.4%</p>
+                </div>
+                <div class="entry">
+                    <h3>Intermediate (12th)</h3>
+                    <p><em>(2022 - 2024)</em> | CBSE Board - 65%</p>
+                </div>
+                <div class="entry">
+                    <h3>Foundation of Computer Science</h3>
+                </div>
+                <div class="entry">
+                    <h3>IELTS</h3>
+                    <p>6.5 Bands</p>
+                </div>
+            </section>
+
+            <section id="experience">
+                <h2 class="main-title"><i class="fas fa-briefcase"></i> Experience</h2>
+                <div class="entry">
+                    <h3>Warehouse Operative | Hermes</h3>
+                    <p><em>1 year</em> - Handled loading and unloading of trucks.</p>
+                </div>
+                <div class="entry">
+                    <h3>Men's Hairstylist</h3>
+                    <p><em>2 years</em> - Specializing in cuts and grooming.</p>
+                </div>
+                <div class="entry">
+                    <h3>Bartender and Waiter</h3>
+                    <p>Handling drinks and service.</p>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2 class="main-title"><i class="fas fa-cog"></i> Skills</h2>
+                <div class="skill-category">
+                    <h3>Computer Basic</h3>
+                    <ul>
+                        <li>Microsoft Word</li>
+                        <li>Microsoft Excel</li>
+                        <li>Microsoft PowerPoint</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Salon</h3>
+                    <ul>
+                        <li>Male Hair Dressing</li>
+                        <li>Facial</li>
+                        <li>Beard styling</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+    </div>
+    <footer class="footer">
+        <p>&copy; 2025 Bhawesh Kumar. All Rights Reserved.</p>
+    </footer>
+    <!-- Your Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

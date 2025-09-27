@@ -1,0 +1,369 @@
+/* --- Google Font & Global Resets --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f0f2f5; /* A light grey background for contrast */
+}
+
+/* --- Main Resume Container --- */
+.resume-container {
+    display: flex;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden; /* Ensures child elements conform to border-radius */
+}
+
+/* --- Left Sidebar --- */
+.sidebar {
+    background: #2c3e50; /* Dark blue-grey background */
+    color: #ecf0f1; /* Light text color */
+    padding: 30px;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Space between sections */
+}
+
+.profile-section {
+    text-align: center;
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #2ECC71; /* Green border for accent */
+    object-fit: cover;
+}
+
+.sidebar-title {
+    color: #2ECC71; /* Green title color */
+    font-size: 1.2rem;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgba(236, 240, 241, 0.2);
+    display: flex;
+    align-items: center;
+}
+
+.sidebar-title i {
+    margin-right: 10px;
+    width: 20px; /* Aligns icons neatly */
+}
+
+.sidebar p, .sidebar li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #bdc3c7; /* Softer text color */
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding-left: 5px;
+}
+
+.sidebar ul li {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+#contact ul li i {
+    color: #2ECC71;
+    margin-right: 12px;
+    width: 15px;
+}
+
+
+/* --- Right Main Content --- */
+.main-content {
+    background: #ffffff; /* Clean white background */
+    padding: 40px;
+    width: 65%;
+    color: #34495e; /* Dark text for readability */
+}
+
+.main-header {
+    text-align: left;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #f0f2f5;
+    padding-bottom: 20px;
+}
+
+.main-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.main-header .subtitle {
+    font-size: 1.5rem;
+    color: #7f8c8d;
+}
+
+.main-content section {
+    margin-bottom: 35px;
+}
+
+.main-title {
+    color: #2c3e50;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #2ECC71; /* Green accent line */
+    display: flex;
+    align-items: center;
+}
+
+.main-title i {
+    color: #2ECC71;
+    margin-right: 12px;
+}
+
+.entry {
+    margin-bottom: 20px;
+}
+
+.entry h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.entry p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+#skills .skill-category {
+    margin-bottom: 20px;
+}
+
+#skills ul {
+    list-style-position: inside;
+    padding-left: 5px;
+}
+
+#skills ul li {
+    margin-bottom: 5px;
+}
+
+/* --- Animations (for js/main.js) --- */
+/* Class to hide elements initially */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Class to show elements when they scroll into view */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Responsiveness for smaller screens --- */
+@media (max-width: 800px) {
+    .resume-container {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .sidebar, .main-content {
+        width: 100%;
+    }
+}
+
+/* 
+=====================================================================
+=== ADDITIONAL CSS FOR MULTI-PAGE LAYOUT (DO NOT REMOVE) ===
+=====================================================================
+*/
+
+/* --- Header / Navbar --- */
+.header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1.1rem;
+    margin-left: 30px;
+    transition: color 0.3s ease;
+    padding-bottom: 5px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #2ECC71;
+    border-bottom: 2px solid #2ECC71;
+}
+
+/* --- General Page Styling --- */
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    min-height: calc(100vh - 130px); /* Full height minus header and footer */
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 40px;
+}
+
+/* --- Home Page Specific Styles --- */
+.home-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background: #fff;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.home-image img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 7px solid #2ECC71;
+    object-fit: cover;
+}
+
+.home-text h1 {
+    font-size: 3rem;
+    color: #2c3e50;
+}
+
+.home-text .bio {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    margin: 15px 0;
+    max-width: 600px;
+}
+
+.objective-box {
+    background: #f9f9f9;
+    border-left: 4px solid #2ECC71;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+.objective-box h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2ECC71;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background: #27ae60;
+    transform: translateY(-2px);
+}
+
+/* --- About & Experience Page Cards/Grids --- */
+.about-grid, .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.card, .experience-column, .skills-column {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h2, .experience-column h2, .skills-column h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #2ECC71;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.card ul { list-style: none; }
+.card ul li { margin-bottom: 12px; font-size: 1.1rem; }
+.card ul li i { color: #2ECC71; margin-right: 10px; }
+
+/* --- Experience Timeline --- */
+.timeline { position: relative; }
+.timeline-item {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    background: #f9f9f9;
+    border-left: 3px solid #2ECC71;
+    border-radius: 5px;
+}
+.timeline-item h3 { color: #34495e; }
+.timeline-item p { color: #7f8c8d; }
+
+/* --- CV Showcase Page --- */
+.download-bar {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.download-bar p { margin-bottom: 15px; }
+
+.download-buttons .btn {
+    margin: 5px 10px;
+}
+
+/* --- Footer --- */
+.footer {
+    background: #2c3e50;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 20px 0;
+    height: 60px;
+}
